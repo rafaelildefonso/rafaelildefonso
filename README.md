@@ -2,7 +2,7 @@
 ## Turning the impossible into reality
 
 <div style="display: flex; gap: 20px; justify-content: space-between;">
-  <a href="https://marcoumweb.com" _blank><img src="marco_um.png" width="50" /></a>
+  <a href="https://marcoumweb.com" target="_blank"><img src="marco_um.png" width="50" /></a>
   <img src="koda.png" width="50" />
 </div>
 
